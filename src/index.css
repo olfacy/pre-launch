@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0a0607;
+  --color-cream: #f5efe8;
+  --color-muted: #9c8f8b;
+  --color-gold: #cdaf86;
+
+  --font-serif: 'Playfair Display', 'Iowan Old Style', 'Georgia', serif;
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-geist: 'Geist', 'Geist Placeholder', sans-serif;
+
+  --breakpoint-split: 860px;
+}
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+}
