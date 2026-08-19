@@ -22,15 +22,15 @@ function App() {
 
   return (
     <main className="flex min-h-[100svh] w-full flex-col-reverse bg-black split:flex-row">
-      <section className="flex min-w-0 flex-1 flex-col justify-between px-6 pt-8 pb-7 split:basis-1/2 split:px-[clamp(28px,5vw,88px)] split:pt-14 split:pb-8">
-        <img src={logo} alt="Olfacy" className="md:h-10 h-8 w-auto self-start" />
+      <section className="flex min-w-0 flex-1 flex-col justify-between px-6 pt-10 md:pt-8 pb-7 split:basis-1/2 split:px-[clamp(28px,5vw,88px)] split:pt-14 split:pb-8">
+        <img src={logo} alt="Olfacy" className="md:h-10 h-6 w-auto self-start" />
 
         <div className="my-auto flex w-full min-w-0 flex-col items-start gap-6 py-9 split:gap-7 split:py-12">
           <span className="[font-feature-settings:'blwf'_on,'cv03'_on,'cv04'_on,'cv09'_on,'cv11'_on] inline-flex items-center gap-2.5 rounded-full border border-white/[14%] bg-white/[4%] px-[6px] py-[3px] font-geist text-xs font-normal not-italic tracking-[0.01em] text-white uppercase">
             COMING SOON <span className="text-gold">✦</span> <span className='opacity-55 '>JOIN THE FIRST DROP</span> 
           </span>
 
-          <h1 className="m-0 font-serif text-[clamp(38px,4.6vw,64px)] leading-[1.08] font-light tracking-[-0.02em] text-cream">
+          <h1 className="m-0 font-serif text-[clamp(32px,4.4vw,64px)] md:text-[clamp(38px,4.6vw,64px)] leading-[1.08] font-light tracking-[-0.02em] text-cream">
             Where every
             <br />
             scent has a <span className="text-gold ">story.</span>
