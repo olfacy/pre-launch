@@ -8,7 +8,10 @@
       "Bash(python3 -c ' *)",
       "Bash(python3 /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/cdp_screenshot.py ws://localhost:9333/devtools/page/4E5CF12B9E6F001B48D00FC296147DCF 1440 900 http://localhost:5173/ /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/shots/tw-desktop.png)",
       "Bash(python3 /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/cdp_screenshot.py ws://localhost:9333/devtools/page/4E5CF12B9E6F001B48D00FC296147DCF 390 900 http://localhost:5173/ /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/shots/tw-mobile.png)",
-      "Bash(python3 /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/cdp_eval.py ws://localhost:9333/devtools/page/4E5CF12B9E6F001B48D00FC296147DCF 'JSON.stringify\\({fontFeatureSettings: getComputedStyle\\(document.querySelector\\(\".inline-flex\"\\)\\).fontFeatureSettings, fontFamily: getComputedStyle\\(document.querySelector\\(\".inline-flex\"\\)\\).fontFamily}\\)')"
+      "Bash(python3 /private/tmp/claude-501/-Users-shameem-Olfacy/30b871d1-a348-4c67-a3ea-9721e070c508/scratchpad/cdp_eval.py ws://localhost:9333/devtools/page/4E5CF12B9E6F001B48D00FC296147DCF 'JSON.stringify\\({fontFeatureSettings: getComputedStyle\\(document.querySelector\\(\".inline-flex\"\\)\\).fontFeatureSettings, fontFamily: getComputedStyle\\(document.querySelector\\(\".inline-flex\"\\)\\).fontFamily}\\)')",
+      "Bash(git fetch *)",
+      "Bash(git rev-list *)",
+      "Bash(git stash *)"
     ]
   }
 }
