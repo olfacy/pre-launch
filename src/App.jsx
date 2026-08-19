@@ -58,7 +58,7 @@ function App() {
       </section>
 
       <section
-        className="h-[70vh] min-h-[280px] min-w-0 flex-1 split:h-auto split:min-h-0 split:basis-1/2"
+        className="h-[70vh] min-h-[68vh] min-w-0 flex-1 split:h-auto split:min-h-0 split:basis-1/2"
         aria-label="Olfacy fragrance"
       >
         <LiquidDistortion
